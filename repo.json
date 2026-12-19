@@ -28,24 +28,24 @@
     "Author": "CheesyChiz",
     "Name": "Positional Cue",
     "InternalName": "PositionalCue",
-    "AssemblyVersion": "0.5.0.1",
+    "AssemblyVersion": "0.5.0.2",
     "Description": "Positional HUD and target ring with sound cues. Optional experimental Wrath ST/AoE combo-button forecast with current adjusted cast time and per-job hotbar bindings. Reborn and RSR supply direction-only positional hints. No movement or action execution. Settings: /pcue.",
     "Punchline": "Positional hints and an optional Wrath spell forecast.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/CheesyChiz/PositionalCue",
     "IconUrl": "https://raw.githubusercontent.com/CheesyChiz/PositionalCue/main/assets/icon.png",
-    "Changelog": "Fix a native ImGui crash when opening Forecast settings. Skip empty job labels and blank status text.",
+    "Changelog": "Auto: ignore movement-only Reborn presets when Wrath or RSR is active.",
     "Tags": [
       "positional",
       "wrath",
       "melee",
       "overlay"
     ],
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/CheesyChiz/DalamudPlugins/main/packages/PositionalCue/0.5.0.1.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/CheesyChiz/DalamudPlugins/main/packages/PositionalCue/0.5.0.1.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/CheesyChiz/DalamudPlugins/main/packages/PositionalCue/0.5.0.1.zip",
-    "LastUpdate": 1797700509
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/CheesyChiz/DalamudPlugins/main/packages/PositionalCue/0.5.0.2.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/CheesyChiz/DalamudPlugins/main/packages/PositionalCue/0.5.0.2.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/CheesyChiz/DalamudPlugins/main/packages/PositionalCue/0.5.0.2.zip",
+    "LastUpdate": 1797701693
   },
   {
     "Author": "CheesyChiz",
